@@ -2,7 +2,6 @@
 
 Arduino project that counts down from 9 to 0 on a 4-digit 7-segment display. A 74HC595 shift register drives the display's segment lines, so the segments need only 3 Arduino pins (data, clock, latch) instead of 8.
 
-Based on the Elegoo UNO R3 starter kit lesson for the 4-digit display.
 
 ## Hardware
 
